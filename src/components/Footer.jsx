@@ -3,10 +3,10 @@ import { SiGmail } from 'react-icons/si'
 import './Footer.css'
 
 const links = [
-  { label: 'Email', href: 'mailto:yourname@gmail.com', icon: SiGmail, color: '#EA4335' },
+  { label: 'Email', href: 'mailto:rosemarychinoko@gmail.com', icon: SiGmail, color: '#EA4335' },
   { label: 'GitHub', href: 'https://github.com/RosemaryChinoko', icon: FaGithub, color: '#24292f' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/your-profile', icon: FaLinkedinIn, color: '#0A66C2' },
-  { label: 'TikTok', href: 'https://www.tiktok.com/@your-handle', icon: FaTiktok, color: '#000000' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/rosiemarie', icon: FaLinkedinIn, color: '#0A66C2' },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@miss_it.mw', icon: FaTiktok, color: '#000000' },
   { label: 'Back to top', href: '#top', icon: FaArrowUp, color: '#5a62c8' },
 ]
 

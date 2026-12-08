@@ -1,7 +1,7 @@
 import './About.css'
 
 const skills = [
-    {title: 'Design', text: 'Clean layouts that are esy to read and easy to use.'},
+    {title: 'Design', text: 'Clean layouts that are easy to read and easy to use.'},
     {title: 'Build', text: 'Fast websites that look great on phones and computers.'},
     {title: 'Launch', text: 'I help you go live and show you how to manage your site.'},
 ]
