@@ -1,5 +1,5 @@
 import './Hero.css'
-import portrait from '../assets/rosemary.png'
+import portrait from '../assets/rosemary.jpg'
 
 function Hero() {
     return (
@@ -19,7 +19,7 @@ function Hero() {
                 </div>
 
                 <div className="portrait">
-                    <img src={portrait} alt="Portrait of Rosemary Chinoko" />
+                    <img src={portrait} alt="Portrait of Rosemary Chinoko" fetchPriority="high" />
                 </div>
             </div>  
         </section>  

@@ -15,7 +15,7 @@ const projects = [
         href: 'https://github.com/RosemaryChinoko/My-portfolio',
     },
     {
-        title: 'Sample site: coming soon',
+        title: 'Sample site: Online Shop',
         text: 'A practice project for a made-up business. Built to show my skills.',
         color: 'sky',
         image: sampleSite,
@@ -23,7 +23,7 @@ const projects = [
     },
     {
         title:'Your project',
-        text: 'i am taking my first clients. Lets build yours next.',
+        text: "i am taking my first clients. Let's build yours next.",
         color: 'line',
         image:yourSite,
         href: '#contact',

@@ -5,14 +5,14 @@ const plans = [
     {
         name: 'Starter',
         blurb: 'A one-page site to get you online.',
-        price: 'From $___',
-        features: ['One scrolling page', 'Works on every phone', 'Ready in about a week'],
+        price: 'from $150',
+        features: ['One scrolling page', 'Works on every phone', 'Ready in about 2 week'],
         button: 'Choose Starter',
     },
     {
         name: 'Business',
         blurb: 'A full site for your brand.',
-        price: 'From $___',
+        price: 'from $400',
         features: ['Up to five pages', 'Contact form', 'Ready in about four weeks'],
         button: 'Choose Business',
         featured: true,
