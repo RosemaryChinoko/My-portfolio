@@ -12,7 +12,7 @@ const projects = [
         text: 'Designed and built by me with React.',
         color: 'amber',
         image: websitePicture,
-        href: 'https://github.com/RosemaryChinoko/My-portfolio',
+        href: 'https://rosemary-chinoko.netlify.app',
     },
     {
         title: 'Sample site: Online Shop',
