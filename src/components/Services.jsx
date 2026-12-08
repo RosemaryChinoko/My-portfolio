@@ -5,14 +5,14 @@ const plans = [
     {
         name: 'Starter',
         blurb: 'A one-page site to get you online.',
-        price: 'from $150',
+        price: 'from $150(MWK180,000)',
         features: ['One scrolling page', 'Works on every phone', 'Ready in about 2 week'],
         button: 'Choose Starter',
     },
     {
         name: 'Business',
         blurb: 'A full site for your brand.',
-        price: 'from $400',
+        price: 'from $400(MWK450,000)',
         features: ['Up to five pages', 'Contact form', 'Ready in about four weeks'],
         button: 'Choose Business',
         featured: true,
